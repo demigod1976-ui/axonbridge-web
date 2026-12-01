@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Axon Bridge Web — One-page websites for local service businesses</title>
+<meta name="description" content="A modern, mobile-first one-page website for your local business. Flat $199, live in about a week.">
+<style>
+  :root { --ink:#14202b; --muted:#5a6772; --line:#e3e8ec; --bg:#fbfcfd; --accent:#0f6b5c; --accent-ink:#fff; --soft:#eef5f3; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--bg); }
+  .wrap { max-width:960px; margin:0 auto; padding:0 20px; }
+  header { padding:20px 0; border-bottom:1px solid var(--line); background:#fff; }
+  header .wrap { display:flex; justify-content:space-between; align-items:center; gap:12px; }
+  .brand { font-weight:700; letter-spacing:.2px; }
+  .brand span { color:var(--accent); }
+  a { color:var(--accent); }
+  .btn { display:inline-block; background:var(--accent); color:var(--accent-ink); padding:12px 20px; border-radius:8px; text-decoration:none; font-weight:600; }
+  .btn.ghost { background:transparent; color:var(--accent); border:1.5px solid var(--accent); }
+  .hero { padding-top:64px; padding-bottom:48px; }
+  h1 { font-size:clamp(30px,5vw,46px); line-height:1.15; margin:0 0 16px; }
+  h2 { font-size:26px; margin:0 0 20px; }
+  .lead { font-size:19px; color:var(--muted); max-width:620px; margin:0 0 28px; }
+  .cta-row { display:flex; gap:12px; flex-wrap:wrap; }
+  section { padding:48px 0; border-top:1px solid var(--line); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:16px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:20px; }
+  .card h3 { margin:0 0 6px; font-size:18px; }
+  .card p { margin:0; color:var(--muted); font-size:16px; }
+  .price { background:var(--soft); border:1px solid #cfe3de; border-radius:14px; padding:28px; display:grid; gap:20px; grid-template-columns:1fr; }
+  @media (min-width:720px){ .price { grid-template-columns:220px 1fr; align-items:center; } }
+  .amount { font-size:52px; font-weight:800; line-height:1; }
+  .amount small { display:block; font-size:15px; font-weight:500; color:var(--muted); margin-top:8px; }
+  ul.check { margin:0; padding:0; list-style:none; }
+  ul.check li { padding-left:26px; position:relative; margin:6px 0; }
+  ul.check li::before { content:"✓"; position:absolute; left:0; color:var(--accent); font-weight:700; }
+  ol.steps { counter-reset:s; list-style:none; padding:0; margin:0; display:grid; gap:12px; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); }
+  ol.steps li { counter-increment:s; background:#fff; border:1px solid var(--line); border-radius:12px; padding:18px; }
+  ol.steps li::before { content:counter(s); display:grid; place-items:center; width:28px; height:28px; border-radius:50%; background:var(--accent); color:#fff; font-weight:700; margin-bottom:8px; }
+  details { background:#fff; border:1px solid var(--line); border-radius:10px; padding:14px 18px; margin-bottom:10px; }
+  summary { font-weight:600; cursor:pointer; }
+  details p { color:var(--muted); margin:10px 0 0; }
+  .sample-tag { display:inline-block; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.6px; background:#fff4d6; color:#7a5600; padding:2px 8px; border-radius:4px; margin-bottom:8px; }
+  footer { padding:32px 0 48px; border-top:1px solid var(--line); color:var(--muted); font-size:15px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand">Axon Bridge <span>Web</span></div>
+    <a class="btn" href="mailto:web@axonbridge.org?subject=Website%20for%20my%20business">Email us</a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <h1>A modern website for your local business, live in about a week.</h1>
+    <p class="lead">Most of your customers find you on their phone. We build fast, clean one-page websites that make it easy to call you or request a quote, for one flat price.</p>
+    <div class="cta-row">
+      <a class="btn" href="mailto:web@axonbridge.org?subject=Website%20for%20my%20business">Get started for $199</a>
+      <a class="btn ghost" href="demo/sample/">See a sample site</a>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <h2>What you get</h2>
+      <div class="grid">
+        <div class="card"><h3>Mobile-first design</h3><p>Looks sharp and loads fast on any phone, tablet or computer.</p></div>
+        <div class="card"><h3>Tap-to-call &amp; quote form</h3><p>A big call button and a simple contact form that sends requests to your email.</p></div>
+        <div class="card"><h3>Your services &amp; area</h3><p>Services, service area, hours and a map, written clearly for your customers.</p></div>
+        <div class="card"><h3>Local search basics</h3><p>Proper titles, descriptions and business details so search engines understand your page.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Price &amp; terms</h2>
+      <div class="price">
+        <div class="amount">$199<small>one-time, flat price</small></div>
+        <ul class="check">
+          <li>One-page website, designed and built for your business</li>
+          <li>2 revision rounds included</li>
+          <li>Setup on your domain or free hosting included</li>
+          <li>50% upfront, 50% when you're happy with it</li>
+          <li>Secure payment by PayPal invoice (card accepted)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>How it works</h2>
+      <ol class="steps">
+        <li><strong>Tell us about your business.</strong> Services, area, photos if you have them. A short email is enough.</li>
+        <li><strong>We build a first version.</strong> Usually within 3 business days of the deposit.</li>
+        <li><strong>You review.</strong> Two rounds of changes are included.</li>
+        <li><strong>We put it live.</strong> On your domain or free hosting, then you pay the balance.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <span class="sample-tag">Sample</span>
+      <h2>See what a site looks like</h2>
+      <p>This is a sample for a fictional plumbing company, not a real client. It shows the kind of page we build.</p>
+      <a class="btn ghost" href="demo/sample/">Open the sample site</a>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Questions</h2>
+      <details><summary>How long does it take?</summary><p>About 5 business days from deposit to live site, depending on how quickly you send feedback.</p></details>
+      <details><summary>Do I need a domain or hosting?</summary><p>If you already have a domain, we'll connect the new site to it and you keep full ownership. If not, we can host it free on a reliable static host, and you can add a domain any time.</p></details>
+      <details><summary>Are there monthly fees?</summary><p>No. The $199 is one-time. Hosting on a free static host costs nothing. If you'd like us to handle future edits, we can talk about that after launch, but it's optional.</p></details>
+      <details><summary>How do I pay?</summary><p>By PayPal invoice: you can pay with a PayPal account or a card. 50% to start, 50% when you approve the final site.</p></details>
+      <details><summary>Who are you?</summary><p>Axon Bridge is a small web studio based in Seoul, South Korea, working remotely with small businesses. We work by email, so there's no need for calls or meetings.</p></details>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Get in touch</h2>
+      <p>Email <a href="mailto:web@axonbridge.org">web@axonbridge.org</a> with your business name and current website (if any). We'll reply within one business day.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    Axon Bridge · 12F, 90 Jinhwang-do-ro, Gangdong-gu, Seoul 05355, Republic of Korea · <a href="mailto:web@axonbridge.org">web@axonbridge.org</a>
+  </div>
+</footer>
+</body>
+</html>
